@@ -8,7 +8,7 @@ An index of the tools I’ve made. Each one lives in its own repository.
 
 | Tool | What it does | Get it |
 |---|---|---|
-| [**CleanTube**](https://github.com/sergionvte/CleanTube) | Safari extension that removes distractions from YouTube and adds original audio, PiP and extra volume | [Download](https://github.com/sergionvte/CleanTube/releases/latest) |
+| [**Calma**](https://github.com/sergionvte/Calma) | Safari extension that removes distractions from YouTube, X and Instagram, and downloads videos from X and Instagram | [Download](https://github.com/sergionvte/Calma/releases/latest) |
 | [**Brisa**](https://github.com/sergionvte/Brisa) | Cleans, organizes and lightens your Mac, with a preview before every action | [Download](https://github.com/sergionvte/Brisa/releases/latest) |
 
 ## In the browser

@@ -8,7 +8,7 @@
 
 | Herramienta | Qué hace | Obtener |
 |---|---|---|
-| [**CleanTube**](https://github.com/sergionvte/CleanTube) | Extensión de Safari que quita distracciones de YouTube y añade audio original, PiP y más volumen | [Descargar](https://github.com/sergionvte/CleanTube/releases/latest) |
+| [**Calma**](https://github.com/sergionvte/Calma) | Extensión de Safari que quita distracciones de YouTube, X e Instagram, y descarga vídeos de X e Instagram | [Descargar](https://github.com/sergionvte/Calma/releases/latest) |
 | [**Brisa**](https://github.com/sergionvte/Brisa) | Limpia, ordena y aligera el Mac, con vista previa antes de cada acción | [Descargar](https://github.com/sergionvte/Brisa/releases/latest) |
 
 ## En el navegador
