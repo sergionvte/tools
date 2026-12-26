@@ -8,7 +8,7 @@ An index of the tools I’ve made. Each one lives in its own repository.
 
 | Tool | What it does | Get it |
 |---|---|---|
-| [**Calma**](https://github.com/sergionvte/Calma) | Safari extension that removes distractions from YouTube, X and Instagram, and downloads videos from X and Instagram | [Download](https://github.com/sergionvte/Calma/releases/latest) |
+| [**Mediafari**](https://github.com/sergionvte/Mediafari) | YouTube, X and Instagram, your way, in Safari: hide distractions, change the font and download videos from X and Instagram | [Download](https://github.com/sergionvte/Mediafari/releases/latest) |
 | [**Brisa**](https://github.com/sergionvte/Brisa) | Cleans, organizes and lightens your Mac, with a preview before every action | [Download](https://github.com/sergionvte/Brisa/releases/latest) |
 
 ## In the browser

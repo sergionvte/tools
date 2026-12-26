@@ -8,7 +8,7 @@
 
 | Herramienta | Qué hace | Obtener |
 |---|---|---|
-| [**Calma**](https://github.com/sergionvte/Calma) | Extensión de Safari que quita distracciones de YouTube, X e Instagram, y descarga vídeos de X e Instagram | [Descargar](https://github.com/sergionvte/Calma/releases/latest) |
+| [**Mediafari**](https://github.com/sergionvte/Mediafari) | YouTube, X e Instagram a tu gusto en Safari: oculta distracciones, cambia la fuente y descarga vídeos de X e Instagram | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
 | [**Brisa**](https://github.com/sergionvte/Brisa) | Limpia, ordena y aligera el Mac, con vista previa antes de cada acción | [Descargar](https://github.com/sergionvte/Brisa/releases/latest) |
 
 ## En el navegador
