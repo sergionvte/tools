@@ -1,27 +1,29 @@
-# Herramientas
+# Tools
 
-Índice de las herramientas que he hecho. Cada una vive en su propio repositorio.
+English · [Español](README.es.md)
 
-## Para Mac
+An index of the tools I’ve made. Each one lives in its own repository.
 
-| Herramienta | Qué hace | Obtener |
+## For Mac
+
+| Tool | What it does | Get it |
 |---|---|---|
-| [**CleanTube**](https://github.com/sergionvte/CleanTube) | Extensión de Safari que quita distracciones de YouTube y añade audio original, PiP y más volumen | [Descargar](https://github.com/sergionvte/CleanTube/releases/latest) |
-| [**Brisa**](https://github.com/sergionvte/Brisa) | Limpia, ordena y aligera el Mac, con vista previa antes de cada acción | [Descargar](https://github.com/sergionvte/Brisa/releases/latest) |
+| [**CleanTube**](https://github.com/sergionvte/CleanTube) | Safari extension that removes distractions from YouTube and adds original audio, PiP and extra volume | [Download](https://github.com/sergionvte/CleanTube/releases/latest) |
+| [**Brisa**](https://github.com/sergionvte/Brisa) | Cleans, organizes and lightens your Mac, with a preview before every action | [Download](https://github.com/sergionvte/Brisa/releases/latest) |
 
-## En el navegador
+## In the browser
 
-No hay que instalar nada.
+Nothing to install.
 
-| Herramienta | Qué hace | Usar |
+| Tool | What it does | Use it |
 |---|---|---|
-| [**Tapiz**](https://github.com/sergionvte/tapiz) | Crea fondos de pantalla con patrones a la medida exacta de tu pantalla | [Abrir](https://sergionvte.github.io/tapiz/) |
-| [**Silueta**](https://github.com/sergionvte/silueta) | Recorta tu foto de perfil y le pone fondo, marco, contorno y sombra | [Abrir](https://sergionvte.github.io/silueta/) |
-| [**Avatar-pic**](https://github.com/sergionvte/avatar-pic) | Crea avatares a tinta, en blanco y negro | [Abrir](https://sergionvte.github.io/avatar-pic/) |
-| [**Mock**](https://github.com/sergionvte/mock) | Crea carruseles de Instagram y TikTok para recomendar apps de iPhone | [Abrir](https://sergionvte.github.io/mock/) |
+| [**Tapiz**](https://github.com/sergionvte/tapiz) | Creates patterned wallpapers at the exact size of your screen | [Open](https://sergionvte.github.io/tapiz/) |
+| [**Silueta**](https://github.com/sergionvte/silueta) | Cuts out your profile picture and adds a background, frame, outline and shadow | [Open](https://sergionvte.github.io/silueta/) |
+| [**Avatar-pic**](https://github.com/sergionvte/avatar-pic) | Creates black-and-white ink avatars | [Open](https://sergionvte.github.io/avatar-pic/) |
+| [**Mock**](https://github.com/sergionvte/mock) | Creates Instagram and TikTok carousels to recommend iPhone apps (in Spanish) | [Open](https://sergionvte.github.io/mock/) |
 
-## Para programar
+## For developers
 
-| Herramienta | Qué hace | Obtener |
+| Tool | What it does | Get it |
 |---|---|---|
-| [**apigen**](https://github.com/sergionvte/api-template) | Genera APIs seguras con FastAPI a partir de un archivo YAML | [Ver el código](https://github.com/sergionvte/api-template) |
+| [**apigen**](https://github.com/sergionvte/api-template) | Generates secure FastAPI APIs from a YAML file | [View the code](https://github.com/sergionvte/api-template) |
