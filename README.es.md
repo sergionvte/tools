@@ -6,7 +6,7 @@ Las herramientas que he hecho y para qué sirve cada una. Cada herramienta vive 
 
 | Herramienta | Para qué sirve | Funciona en | Idiomas | Obtener |
 |---|---|---|---|---|
-| [**Mediafari**](#mediafari) | YouTube, X e Instagram sin distracciones | Safari para Mac | Español, inglés | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
+| [**Meri**](#meri) | YouTube, X e Instagram sin distracciones | Safari para Mac | Español, inglés | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
 | [**Brisa**](#brisa) | Un Mac más limpio, ordenado y ligero | macOS 26 o posterior | Español, inglés | [Descargar](https://github.com/sergionvte/Brisa/releases/latest) |
 | [**Tapiz**](#tapiz) | Fondos de pantalla a la medida exacta | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/tapiz/) |
 | [**Silueta**](#silueta) | Fotos de perfil con otro fondo | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/silueta/) |
@@ -18,11 +18,11 @@ Todas tienen algo en común: **tus datos se quedan contigo**. Ninguna de las app
 
 ## Para Mac
 
-### Mediafari
+### Meri
 
 [![Última versión](https://img.shields.io/github/v/release/sergionvte/Mediafari?label=versi%C3%B3n)](https://github.com/sergionvte/Mediafari/releases/latest)
 
-<img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/ventana.png" width="280" alt="Ventana de Mediafari con los ajustes de reproducción">
+<img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/ventana.png" width="280" alt="Ventana de Meri con los ajustes de reproducción">
 
 Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y añade lo que falta. Cada opción se activa o desactiva por separado.
 

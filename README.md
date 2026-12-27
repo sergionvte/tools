@@ -6,7 +6,7 @@ The tools I’ve made, and what each one is for. Every tool lives in its own rep
 
 | Tool | What it’s for | Works on | Languages | Get it |
 |---|---|---|---|---|
-| [**Mediafari**](#mediafari) | YouTube, X and Instagram without distractions | Safari for Mac | English, Spanish | [Download](https://github.com/sergionvte/Mediafari/releases/latest) |
+| [**Meri**](#meri) | YouTube, X and Instagram without distractions | Safari for Mac | English, Spanish | [Download](https://github.com/sergionvte/Mediafari/releases/latest) |
 | [**Brisa**](#brisa) | A cleaner, tidier and lighter Mac | macOS 26 or later | English, Spanish | [Download](https://github.com/sergionvte/Brisa/releases/latest) |
 | [**Tapiz**](#tapiz) | Wallpapers that fit your screen exactly | Any browser | English, Spanish | [Open](https://sergionvte.github.io/tapiz/) |
 | [**Silueta**](#silueta) | Profile pictures with a new background | Any browser | English, Spanish | [Open](https://sergionvte.github.io/silueta/) |
@@ -18,11 +18,11 @@ They have something in common: **your data stays with you**. None of the apps ha
 
 ## For Mac
 
-### Mediafari
+### Meri
 
 [![Latest version](https://img.shields.io/github/v/release/sergionvte/Mediafari?label=version)](https://github.com/sergionvte/Mediafari/releases/latest)
 
-<img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/popup.png" width="280" alt="Mediafari popup with its playback settings">
+<img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/popup.png" width="280" alt="Meri popup with its playback settings">
 
 A Safari extension that removes what gets in the way on YouTube, X and Instagram, and adds what’s missing. Each option can be turned on or off separately.
 
