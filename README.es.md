@@ -2,28 +2,127 @@
 
 [English](README.md) · Español
 
-Índice de las herramientas que he hecho. Cada una vive en su propio repositorio.
+Las herramientas que he hecho y para qué sirve cada una. Cada herramienta vive en su propio repositorio, con su documentación completa.
+
+| Herramienta | Para qué sirve | Funciona en | Idiomas | Obtener |
+|---|---|---|---|---|
+| [**Mediafari**](#mediafari) | YouTube, X e Instagram sin distracciones | Safari para Mac | Español, inglés | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
+| [**Brisa**](#brisa) | Un Mac más limpio, ordenado y ligero | macOS 26 o posterior | Español, inglés | [Descargar](https://github.com/sergionvte/Brisa/releases/latest) |
+| [**Tapiz**](#tapiz) | Fondos de pantalla a la medida exacta | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/tapiz/) |
+| [**Silueta**](#silueta) | Fotos de perfil con otro fondo | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/silueta/) |
+| [**Avatar-pic**](#avatar-pic) | Avatares a tinta en blanco y negro | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/avatar-pic/) |
+| [**Mock**](#mock) | Carruseles para recomendar apps de iPhone | Cualquier navegador | Español | [Abrir](https://sergionvte.github.io/mock/) |
+| [**apigen**](#apigen) | APIs seguras a partir de un archivo YAML | Python 3.12 o posterior | Español; las APIs generadas, en español o inglés | [Ver el código](https://github.com/sergionvte/api-template) |
+
+Todas tienen algo en común: **tus datos se quedan contigo**. Ninguna de las apps tiene cuentas, anuncios ni analíticas.
 
 ## Para Mac
 
-| Herramienta | Qué hace | Obtener |
-|---|---|---|
-| [**Mediafari**](https://github.com/sergionvte/Mediafari) | YouTube, X e Instagram a tu gusto en Safari: oculta distracciones, cambia la fuente y descarga vídeos de X e Instagram | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
-| [**Brisa**](https://github.com/sergionvte/Brisa) | Limpia, ordena y aligera el Mac, con vista previa antes de cada acción | [Descargar](https://github.com/sergionvte/Brisa/releases/latest) |
+### Mediafari
+
+[![Última versión](https://img.shields.io/github/v/release/sergionvte/Mediafari?label=versi%C3%B3n)](https://github.com/sergionvte/Mediafari/releases/latest)
+
+<img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/ventana.png" width="280" alt="Ventana de Mediafari con los ajustes de reproducción">
+
+Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y añade lo que falta. Cada opción se activa o desactiva por separado.
+
+- **YouTube:** oculta Shorts, chat, comentarios y más; salta anuncios y patrocinios; mantiene el audio y los títulos originales; fija la calidad, y recuerda la velocidad de cada canal.
+- **X e Instagram:** oculta anuncios, tendencias, Reels y sugerencias, y añade botones para descargar los vídeos y verlos en PiP.
+- **En los tres:** cualquier tipografía de Google Fonts y un selector para ocultar lo que señales.
+
+**Conviene saber:** la versión para descargar no está notarizada por Apple y Safari la desactiva cada vez que se cierra. Para el día a día, instálala desde el código, que necesita Xcode. Los vídeos de YouTube no se pueden descargar.
+
+[Repositorio](https://github.com/sergionvte/Mediafari/blob/main/README.es.md) · [Instalación](https://github.com/sergionvte/Mediafari/blob/main/README.es.md#instalación) · [Cambios](https://github.com/sergionvte/Mediafari/blob/main/CHANGELOG.md)
+
+### Brisa
+
+[![Última versión](https://img.shields.io/github/v/release/sergionvte/Brisa?label=versi%C3%B3n)](https://github.com/sergionvte/Brisa/releases/latest)
+
+<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede recuperar">
+
+Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, no se conecta a internet y no pide la contraseña de administrador.
+
+- **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`.
+- **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer.
+- **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
+- **Utilidades:** Mac despierto, desplazamiento invertido, clic central, gestos con el ratón, y volumen y brillo desde los bordes del trackpad.
+
+**Conviene saber:** la versión para descargar no está notarizada por Apple, así que macOS puede bloquearla en otros Mac. Algunas utilidades necesitan el permiso de Accesibilidad.
+
+[Repositorio](https://github.com/sergionvte/Brisa/blob/main/README.es.md) · [Instalación](https://github.com/sergionvte/Brisa/blob/main/README.es.md#instalación) · [Cambios](https://github.com/sergionvte/Brisa/blob/main/CHANGELOG.md)
 
 ## En el navegador
 
-No hay que instalar nada.
+No hay que instalar nada. Funcionan en el ordenador y en el teléfono, y lo que haces se queda en tu navegador.
 
-| Herramienta | Qué hace | Usar |
-|---|---|---|
-| [**Tapiz**](https://github.com/sergionvte/tapiz) | Crea fondos de pantalla con patrones a la medida exacta de tu pantalla | [Abrir](https://sergionvte.github.io/tapiz/) |
-| [**Silueta**](https://github.com/sergionvte/silueta) | Recorta tu foto de perfil y le pone fondo, marco, contorno y sombra | [Abrir](https://sergionvte.github.io/silueta/) |
-| [**Avatar-pic**](https://github.com/sergionvte/avatar-pic) | Crea avatares a tinta, en blanco y negro | [Abrir](https://sergionvte.github.io/avatar-pic/) |
-| [**Mock**](https://github.com/sergionvte/mock) | Crea carruseles de Instagram y TikTok para recomendar apps de iPhone | [Abrir](https://sergionvte.github.io/mock/) |
+### Tapiz
+
+<img src="https://raw.githubusercontent.com/sergionvte/tapiz/main/cover.webp" width="640" alt="Seis fondos de Tapiz de distintos estilos">
+
+Dibuja fondos de pantalla a la resolución exacta de tu teléfono, tableta, Mac o monitor.
+
+- Cinco estilos: patrones, formas por capas, abstractos, degradados y tipografía.
+- 35 paletas con versión oscura y clara, o tus propios colores, y texto con 20 tipografías.
+- Guarda en PNG o WebP, o como fondo dinámico que cambia con el modo claro y oscuro del Mac.
+
+**Conviene saber:** Safari no puede guardar en WebP. Los favoritos no se sincronizan entre dispositivos.
+
+[Abrir Tapiz](https://sergionvte.github.io/tapiz/) · [Repositorio](https://github.com/sergionvte/tapiz/blob/main/README.es.md)
+
+### Silueta
+
+<img src="https://raw.githubusercontent.com/sergionvte/silueta/main/cover.webp" width="640" alt="Una silueta recortada sobre un fondo geométrico">
+
+Recorta a una persona, mascota u objeto de una foto y le pone fondo, marco, contorno y sombra. La foto nunca sale de tu dispositivo.
+
+- Recorte automático, con un pincel para retocarlo.
+- 17 estilos rápidos que se ven con tu propia foto, y fondos de Tapiz.
+- 8 formas de marco, con la opción de que la cabeza sobresalga.
+- PNG o JPG de hasta 2048 px.
+
+**Conviene saber:** la primera vez descarga un modelo de 40 a 80 MB.
+
+[Abrir Silueta](https://sergionvte.github.io/silueta/) · [Repositorio](https://github.com/sergionvte/silueta/blob/main/README.es.md)
+
+### Avatar-pic
+
+<img src="https://raw.githubusercontent.com/sergionvte/avatar-pic/main/docs/imagenes/avatares.png" width="640" alt="Ocho avatares a tinta en blanco y negro">
+
+Dibuja avatares con líneas gruesas de tinta, pieza a pieza o al azar.
+
+- Caras, peinados, barbas, lentes, sombreros y ropa, con 9 tipos de trazo.
+- Un modo pixel art con piezas dibujadas a mano.
+- Candados para conservar lo que te gusta mientras el azar cambia el resto.
+- PNG de hasta 2048 px, con fondo transparente opcional, o SVG.
+
+**Conviene saber:** el pixel art tiene menos piezas que el estilo a tinta.
+
+[Abrir Avatar-pic](https://sergionvte.github.io/avatar-pic/) · [Repositorio](https://github.com/sergionvte/avatar-pic/blob/main/README.es.md)
+
+### Mock
+
+<img src="https://raw.githubusercontent.com/sergionvte/mock/main/docs/imagenes/plantillas.png" width="640" alt="Las dos plantillas de carrusel de Mock, con un iPhone en cada una">
+
+Crea carruseles de Instagram y TikTok para recomendar apps de iPhone, con tus capturas en un iPhone 16 dibujado a escala.
+
+- Rellena los datos de la app desde la App Store.
+- Dos plantillas y cuatro formatos, con flechas, círculos y anotaciones.
+- Exporta imágenes de 1080 px: a Fotos en el iPhone, o en un .zip en el ordenador.
+
+**Conviene saber:** solo está en español.
+
+[Abrir Mock](https://sergionvte.github.io/mock/) · [Repositorio](https://github.com/sergionvte/mock/blob/main/README.es.md)
 
 ## Para programar
 
-| Herramienta | Qué hace | Obtener |
-|---|---|---|
-| [**apigen**](https://github.com/sergionvte/api-template) | Genera APIs seguras con FastAPI a partir de un archivo YAML | [Ver el código](https://github.com/sergionvte/api-template) |
+### apigen
+
+Convierte un archivo YAML en una API completa con FastAPI: modelos, rutas, migración de la base de datos, permisos, pruebas y documentación.
+
+- Protegida desde el principio frente al OWASP API Top 10, con controles para SOC 2 e ISO 27701.
+- Incluye inicio de sesión, cuentas, correo, tareas en segundo plano y límite de peticiones.
+- Exportación y borrado de datos personales, y cifrado de los campos sensibles.
+
+**Conviene saber:** los comandos y la documentación interna están en español.
+
+[Repositorio](https://github.com/sergionvte/api-template/blob/main/README.es.md) · [Primeros pasos](https://github.com/sergionvte/api-template/blob/main/README.es.md#primeros-pasos)
