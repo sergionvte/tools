@@ -45,7 +45,7 @@ An app that cleans, organizes and lightens your Mac. It always shows you what’
 - **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`.
 - **Organize:** sorts files by type or projects by technology, and can be undone.
 - **Apps:** shows which ones use the most memory and uninstalls them along with their leftovers.
-- **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, and volume and brightness from the trackpad edges.
+- **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, and volume and brightness from the trackpad edges: the sides, or the top and bottom.
 
 **Good to know:** the downloadable version isn’t notarized by Apple, so macOS may block it on other Macs. Some utilities need the Accessibility permission.
 
