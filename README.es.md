@@ -20,7 +20,7 @@ Todas tienen algo en común: **tus datos se quedan contigo**. Ninguna de las app
 
 ### Meri
 
-[![Última versión](https://img.shields.io/github/v/release/sergionvte/Mediafari?label=versi%C3%B3n)](https://github.com/sergionvte/Mediafari/releases/latest)
+**[Descargar la última versión](https://github.com/sergionvte/Mediafari/releases/latest)**
 
 <img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/ventana.png" width="280" alt="Ventana de Meri con los ajustes de reproducción">
 
@@ -36,7 +36,7 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 
 ### Brisa
 
-[![Última versión](https://img.shields.io/github/v/release/sergionvte/Brisa?label=versi%C3%B3n)](https://github.com/sergionvte/Brisa/releases/latest)
+**[Descargar la última versión](https://github.com/sergionvte/Brisa/releases/latest)**
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede recuperar">
 
