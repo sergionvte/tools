@@ -45,7 +45,7 @@ Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar a
 - **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
-- **Utilidades:** Mac despierto, desplazamiento invertido, clic central, gestos con el ratón, volumen y brillo desde los bordes del trackpad (los laterales, o el de arriba y el de abajo) y cambio de ventana con miniaturas, como Alt + Tab, con el atajo que elijas.
+- **Utilidades:** Mac despierto, desplazamiento invertido, clic central, gestos con el ratón, volumen y brillo desde los bordes del trackpad (los laterales, o el de arriba y el de abajo, con una vibración ligera a cada paso) y cambio de ventana con miniaturas, como Alt + Tab, con el atajo que elijas.
 
 **Conviene saber:** la versión para descargar no está notarizada por Apple, así que macOS puede bloquearla en otros Mac. Algunas utilidades necesitan el permiso de Accesibilidad, y las miniaturas de las ventanas, el de Grabación de pantalla.
 
