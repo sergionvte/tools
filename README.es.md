@@ -43,7 +43,7 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, no se conecta a internet y no pide la contraseña de administrador.
 
 - **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`.
-- **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer.
+- **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
 - **Utilidades:** Mac despierto, desplazamiento invertido, clic central, gestos con el ratón, volumen y brillo desde los bordes del trackpad (los laterales, o el de arriba y el de abajo) y cambio de ventana con miniaturas, como Alt + Tab, con el atajo que elijas.
 
