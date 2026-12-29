@@ -45,7 +45,7 @@ An app that cleans, organizes and lightens your Mac. It always shows you what’
 - **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`.
 - **Organize:** sorts files by type or projects by technology, and can be undone. Downloads, Desktop and Documents can also be organized from the menu bar.
 - **Apps:** shows which ones use the most memory and uninstalls them along with their leftovers.
-- **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, volume and brightness from the trackpad edges (the sides, or the top and bottom, with a slight vibration at each step), window switching with previews, like Alt + Tab, with the shortcut you choose, and notes at the edge of the screen that can sync with your iPhone through the Notes app.
+- **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, volume and brightness from the trackpad edges (the sides, or the top and bottom, with a slight vibration at each step), window switching with previews, like Alt + Tab, with the shortcut you choose, notes at the edge of the screen that can sync with your iPhone through the Notes app, and a keyboard lock so you can clean it.
 
 **Good to know:** the downloadable version isn’t notarized by Apple, so macOS may block it on other Macs. Some utilities need the Accessibility permission, the window previews need Screen Recording, and syncing the notes needs permission to use the Notes app.
 
