@@ -38,11 +38,11 @@ A Safari extension that removes what gets in the way on YouTube, X and Instagram
 
 **[Download the latest version](https://github.com/sergionvte/Brisa/releases/latest)**
 
-<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can recover">
+<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can free up">
 
 An app that cleans, organizes and lightens your Mac. It always shows you what’s going to happen before doing it, only connects to the internet when you ask it to check for updates or install one, and doesn’t ask for the administrator password.
 
-- **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`.
+- **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`. What apps create again is deleted right away, so the space is free in two clicks.
 - **Organize:** sorts files by type or projects by technology, and can be undone. Downloads, Desktop and Documents can also be organized from the menu bar.
 - **Apps:** shows which ones use the most memory and uninstalls them along with their leftovers.
 - **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, trackpad edges and corners that do what you choose (volume, brightness, music, windows and more, with a slight vibration at each step), window switching with previews, like Alt + Tab, with the shortcut you choose, notes at the edge of the screen that can sync with your iPhone through the Notes app, and a keyboard lock so you can clean it.

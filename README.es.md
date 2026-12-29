@@ -38,11 +38,11 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 
 **[Descargar la última versión](https://github.com/sergionvte/Brisa/releases/latest)**
 
-<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede recuperar">
+<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede liberar">
 
 Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
 
-- **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`.
+- **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`. Lo que las apps vuelven a crear se borra al momento: el espacio queda libre en dos clics.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
 - **Utilidades:** Mac despierto, desplazamiento invertido, clic central, gestos con el ratón, bordes y esquinas del trackpad que hacen lo que elijas (volumen, brillo, música, ventanas y más, con una vibración ligera a cada paso), cambio de ventana con miniaturas, como Alt + Tab, con el atajo que elijas, notas en el borde de la pantalla que se pueden sincronizar con el iPhone a través de la app Notas, y bloqueo del teclado para limpiarlo.
