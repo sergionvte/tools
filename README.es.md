@@ -40,7 +40,7 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede recuperar">
 
-Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones, y no pide la contraseña de administrador.
+Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
 
 - **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.

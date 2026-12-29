@@ -40,7 +40,7 @@ A Safari extension that removes what gets in the way on YouTube, X and Instagram
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can recover">
 
-An app that cleans, organizes and lightens your Mac. It always shows you what’s going to happen before doing it, only connects to the internet when you ask it to check for updates, and doesn’t ask for the administrator password.
+An app that cleans, organizes and lightens your Mac. It always shows you what’s going to happen before doing it, only connects to the internet when you ask it to check for updates or install one, and doesn’t ask for the administrator password.
 
 - **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`.
 - **Organize:** sorts files by type or projects by technology, and can be undone. Downloads, Desktop and Documents can also be organized from the menu bar.
