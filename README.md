@@ -38,7 +38,7 @@ A Safari extension that removes what gets in the way on YouTube, X and Instagram
 
 **[Download the latest version](https://github.com/sergionvte/Brisa/releases/latest)**
 
-<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can free up">
+<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can free up and what will happen">
 
 An app that cleans, organizes and lightens your Mac. It always shows you what’s going to happen before doing it, only connects to the internet when you ask it to check for updates or install one, and doesn’t ask for the administrator password.
 

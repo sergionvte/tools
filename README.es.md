@@ -38,7 +38,7 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 
 **[Descargar la última versión](https://github.com/sergionvte/Brisa/releases/latest)**
 
-<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede liberar">
+<img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede liberar y lo que va a pasar">
 
 Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
 
