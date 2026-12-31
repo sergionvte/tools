@@ -47,9 +47,9 @@ An app that cleans, organizes and lightens your Mac. It always shows you what’
 - **Apps:** shows which ones use the most memory and uninstalls them along with their leftovers.
 - **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, trackpad edges and corners that do what you choose, also per app (volume, brightness, music, tabs, windows, undo and more, with a slight vibration at each step; experimentally, also by moving a finger in from an edge), window switching with previews, like Alt + Tab, with the shortcut you choose, notes at the edge of the screen, with the formatting of the Notes app, that can sync with your iPhone through it, a pocket next to them to keep files at hand while you move them around, hiding menu bar icons behind an arrow, and a keyboard lock so you can clean it.
 
-**Good to know:** it’s free for personal use and its code can be modified, but [not for commercial use](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). The downloadable version isn’t notarized by Apple, so macOS may block it on other Macs. Some utilities need the Accessibility permission, the window previews need Screen Recording, syncing the notes needs permission to use the Notes app, and hiding menu bar icons asks you to choose a macOS settings folder.
+**Good to know:** it’s free for personal use and source available: its code can be read and modified, but [not for commercial use](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). The downloadable version isn’t notarized by Apple, so macOS may block it on other Macs. Some utilities need the Accessibility permission, the window previews need Screen Recording, syncing the notes needs permission to use the Notes app, and hiding menu bar icons asks you to choose a macOS settings folder.
 
-[Repository](https://github.com/sergionvte/Brisa) · [Installation](https://github.com/sergionvte/Brisa#installation) · [Changes](https://github.com/sergionvte/Brisa/blob/main/CHANGELOG.md)
+[Website](https://sergionvte.github.io/Brisa/) · [Repository](https://github.com/sergionvte/Brisa) · [Installation](https://github.com/sergionvte/Brisa#installation) · [Changes](https://github.com/sergionvte/Brisa/blob/main/CHANGELOG.md)
 
 ## In the browser
 
