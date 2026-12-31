@@ -7,7 +7,7 @@ The tools I’ve made, and what each one is for. Every tool lives in its own rep
 | Tool | What it’s for | Works on | Languages | Get it |
 |---|---|---|---|---|
 | [**Meri**](#meri) | YouTube, X and Instagram without distractions | Safari for Mac | English, Spanish | [Download](https://github.com/sergionvte/Mediafari/releases/latest) |
-| [**Brisa**](#brisa) | A cleaner, tidier and lighter Mac | macOS 26 or later | English, Spanish | [Download](https://github.com/sergionvte/Brisa/releases/latest) |
+| [**Brisa**](#brisa) | A cleaner, tidier and lighter Mac | macOS 26 or later | English, Spanish | [Download](https://github.com/sergionvte/Brisa/releases/latest/download/Brisa.dmg) |
 | [**Tapiz**](#tapiz) | Wallpapers that fit your screen exactly | Any browser | English, Spanish | [Open](https://sergionvte.github.io/tapiz/) |
 | [**Silueta**](#silueta) | Profile pictures with a new background | Any browser | English, Spanish | [Open](https://sergionvte.github.io/silueta/) |
 | [**Avatar-pic**](#avatar-pic) | Black-and-white ink avatars | Any browser | English, Spanish | [Open](https://sergionvte.github.io/avatar-pic/) |
@@ -36,7 +36,7 @@ A Safari extension that removes what gets in the way on YouTube, X and Instagram
 
 ### Brisa
 
-**[Download the latest version](https://github.com/sergionvte/Brisa/releases/latest)**
+**[Download the latest version](https://github.com/sergionvte/Brisa/releases/latest/download/Brisa.dmg)**
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can free up and what will happen">
 
