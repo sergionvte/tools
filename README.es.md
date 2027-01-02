@@ -40,12 +40,17 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede liberar y lo que va a pasar">
 
-Una app que limpia, ordena y aligera el Mac. Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
+Una sola app para tener el Mac ligero y a mano lo que más usas. Empezó para poner a punto un solo Mac y fue sumando las utilidades que iban haciendo falta, sin instalar una app para cada una. Casi no gasta: con la ventana cerrada usa alrededor del 0,03 % de un núcleo del procesador y entre 45 y 66 MB de memoria.
+
+Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
 
 - **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`. Lo que las apps vuelven a crear se borra al momento: el espacio queda libre en dos clics.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
-- **Utilidades:** Mac despierto, desplazamiento invertido, clic central, gestos con el ratón, bordes y esquinas del trackpad que hacen lo que elijas, también según la app (volumen, brillo, música, pestañas, ventanas, deshacer, pegar algo copiado, un temporizador y más, con una vibración ligera a cada paso; también al entrar con un dedo desde un borde), cambio de ventana con miniaturas, como Alt + Tab, con el atajo que elijas, notas en el borde de la pantalla, con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella, un bolsillo para tener archivos a mano mientras los mueves, historial del portapapeles, que se borra al salir, iconos de la barra de menús escondidos tras una flecha, y bloqueo del teclado para limpiarlo.
+- **Bordes del trackpad:** desliza un dedo por un borde, toca dos veces una esquina o entra desde un borde, y pasa lo que elijas: volumen, brillo, música, pestañas, ventanas, pegar algo copiado, un temporizador y más. Puede ser distinto en cada app.
+- **En el borde de la pantalla:** notas con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella; un bolsillo para tener archivos a mano mientras los mueves, y el historial del portapapeles, que se borra al salir.
+- **Ratón y ventanas:** cambio de ventana con miniaturas, como Alt + Tab, gestos del trackpad con el ratón, clic central y desplazamiento invertido.
+- **Mac:** mantenerlo despierto, esconder iconos de la barra de menús tras una flecha y bloquear el teclado para limpiarlo.
 
 **Conviene saber:** es gratis para uso personal y de código disponible: se puede leer y modificar, pero [no para uso comercial](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). La versión para descargar no está notarizada por Apple, así que macOS puede bloquearla en otros Mac. Algunas utilidades necesitan el permiso de Accesibilidad, las miniaturas de las ventanas, el de Grabación de pantalla, sincronizar las notas, permiso para usar la app Notas, y esconder iconos de la barra te pide elegir una carpeta de ajustes de macOS.
 

@@ -40,12 +40,17 @@ A Safari extension that removes what gets in the way on YouTube, X and Instagram
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/home.png" width="640" alt="Brisa’s home screen with the space you can free up and what will happen">
 
-An app that cleans, organizes and lightens your Mac. It always shows you what’s going to happen before doing it, only connects to the internet when you ask it to check for updates or install one, and doesn’t ask for the administrator password.
+A single app to keep your Mac light and what you use most at hand. It began as a way to tune up one Mac and took on the utilities that were needed along the way, without installing an app for each one. It uses next to nothing: with the window closed, around 0.03% of one processor core and between 45 and 66 MB of memory.
+
+It always shows you what’s going to happen before doing it, only connects to the internet when you ask it to check for updates or install one, and doesn’t ask for the administrator password.
 
 - **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`. What apps create again is deleted right away, so the space is free in two clicks.
 - **Organize:** sorts files by type or projects by technology, and can be undone. Downloads, Desktop and Documents can also be organized from the menu bar.
 - **Apps:** shows which ones use the most memory and uninstalls them along with their leftovers.
-- **Utilities:** keep the Mac awake, reverse scrolling, middle click, mouse gestures, trackpad edges and corners that do what you choose, also per app (volume, brightness, music, tabs, windows, undo, pasting something you copied, a timer and more, with a slight vibration at each step; also by moving a finger in from an edge), window switching with previews, like Alt + Tab, with the shortcut you choose, notes at the edge of the screen, with the formatting of the Notes app, that can sync with your iPhone through it, a pocket to keep files at hand while you move them around, clipboard history that is deleted when you quit, hiding menu bar icons behind an arrow, and a keyboard lock so you can clean it.
+- **Trackpad edges:** slide a finger along an edge, tap a corner twice or move in from an edge, and it does what you choose: volume, brightness, music, tabs, windows, pasting something you copied, a timer and more. It can be different in each app.
+- **At the edge of the screen:** notes with the formatting of the Notes app, which can sync with your iPhone through it; a pocket to keep files at hand while you move them around, and a clipboard history that is deleted when you quit.
+- **Mouse and windows:** window switching with previews, like Alt + Tab, trackpad gestures with a mouse, middle click and reverse scrolling.
+- **Mac:** keep it awake, hide menu bar icons behind an arrow and lock the keyboard so you can clean it.
 
 **Good to know:** it’s free for personal use and source available: its code can be read and modified, but [not for commercial use](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). The downloadable version isn’t notarized by Apple, so macOS may block it on other Macs. Some utilities need the Accessibility permission, the window previews need Screen Recording, syncing the notes needs permission to use the Notes app, and hiding menu bar icons asks you to choose a macOS settings folder.
 
