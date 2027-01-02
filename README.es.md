@@ -2,12 +2,12 @@
 
 [English](README.md) · Español
 
-Las herramientas que he hecho y para qué sirve cada una. Cada herramienta vive en su propio repositorio, con su documentación completa.
+Las herramientas que hice y para qué sirve cada una. Cada herramienta vive en su propio repositorio, con su documentación completa.
 
 | Herramienta | Para qué sirve | Funciona en | Idiomas | Obtener |
 |---|---|---|---|---|
 | [**Meri**](#meri) | YouTube, X e Instagram sin distracciones | Safari para Mac | Español, inglés | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
-| [**Brisa**](#brisa) | Un Mac más limpio, ordenado y ligero | macOS 26 o posterior | Español, inglés | [Descargar](https://github.com/sergionvte/Brisa/releases/latest/download/Brisa.dmg) |
+| [**Brisa**](#brisa) | Una Mac más limpia, ordenada y ligera | macOS 26 o posterior | Español, inglés | [Descargar](https://github.com/sergionvte/Brisa/releases/latest/download/Brisa.dmg) |
 | [**Tapiz**](#tapiz) | Fondos de pantalla a la medida exacta | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/tapiz/) |
 | [**Silueta**](#silueta) | Fotos de perfil con otro fondo | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/silueta/) |
 | [**Avatar-pic**](#avatar-pic) | Avatares a tinta en blanco y negro | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/avatar-pic/) |
@@ -24,13 +24,13 @@ Todas tienen algo en común: **tus datos se quedan contigo**. Ninguna de las app
 
 <img src="https://raw.githubusercontent.com/sergionvte/Mediafari/main/docs/imagenes/ventana.png" width="280" alt="Ventana de Meri con los ajustes de reproducción">
 
-Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y añade lo que falta. Cada opción se activa o desactiva por separado.
+Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y agrega lo que falta. Cada opción se activa o desactiva por separado.
 
 - **YouTube:** oculta Shorts, chat, comentarios y más; salta anuncios y patrocinios; mantiene el audio y los títulos originales; fija la calidad, y recuerda la velocidad de cada canal.
-- **X e Instagram:** oculta anuncios, tendencias, Reels y sugerencias, y añade botones para descargar los vídeos y verlos en PiP.
+- **X e Instagram:** oculta anuncios, tendencias, Reels y sugerencias, y agrega botones para descargar los videos y verlos en PiP.
 - **En los tres:** cualquier tipografía de Google Fonts y un selector para ocultar lo que señales.
 
-**Conviene saber:** la versión para descargar no está notarizada por Apple y Safari la desactiva cada vez que se cierra. Para el día a día, instálala desde el código, que necesita Xcode. Los vídeos de YouTube no se pueden descargar.
+**Conviene saber:** la versión para descargar no está notarizada por Apple y Safari la desactiva cada vez que se cierra. Para el día a día, instálala desde el código, que necesita Xcode. Los videos de YouTube no se pueden descargar.
 
 [Repositorio](https://github.com/sergionvte/Mediafari/blob/main/README.es.md) · [Instalación](https://github.com/sergionvte/Mediafari/blob/main/README.es.md#instalación) · [Cambios](https://github.com/sergionvte/Mediafari/blob/main/CHANGELOG.md)
 
@@ -40,25 +40,25 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y a�
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede liberar y lo que va a pasar">
 
-Una sola app para tener el Mac ligero y a mano lo que más usas. Empezó para poner a punto un solo Mac y fue sumando las utilidades que iban haciendo falta, sin instalar una app para cada una. Casi no gasta: con la ventana cerrada usa alrededor del 0,03 % de un núcleo del procesador y entre 45 y 66 MB de memoria.
+Una sola app para tener la Mac ligera y a la mano lo que más usas. Empezó para poner a punto una sola Mac y fue sumando las utilidades que iban haciendo falta, sin instalar una app para cada una. Casi no gasta: con la ventana cerrada usa alrededor del 0.03 % de un núcleo del procesador y entre 45 y 66 MB de memoria.
 
-Siempre enseña lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
+Siempre muestra lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
 
 - **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`. Lo que las apps vuelven a crear se borra al momento: el espacio queda libre en dos clics.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
 - **Bordes del trackpad:** desliza un dedo por un borde, toca dos veces una esquina o entra desde un borde, y pasa lo que elijas: volumen, brillo, música, pestañas, ventanas, pegar algo copiado, un temporizador y más. Puede ser distinto en cada app.
-- **En el borde de la pantalla:** notas con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella; un bolsillo para tener archivos a mano mientras los mueves, y el historial del portapapeles, que se borra al salir.
-- **Ratón y ventanas:** cambio de ventana con miniaturas, como Alt + Tab, gestos del trackpad con el ratón, clic central y desplazamiento invertido.
-- **Mac:** mantenerlo despierto, esconder iconos de la barra de menús tras una flecha y bloquear el teclado para limpiarlo.
+- **En el borde de la pantalla:** notas con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella; un bolsillo para tener archivos a la mano mientras los mueves, y el historial del portapapeles, que se borra al salir.
+- **Mouse y ventanas:** cambio de ventana con miniaturas, como Alt + Tab, gestos del trackpad con el mouse, clic central y desplazamiento invertido.
+- **Mac:** mantenerla despierta, esconder íconos de la barra de menús tras una flecha y bloquear el teclado para limpiarlo.
 
-**Conviene saber:** es gratis para uso personal y de código disponible: se puede leer y modificar, pero [no para uso comercial](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). La versión para descargar no está notarizada por Apple, así que macOS puede bloquearla en otros Mac. Algunas utilidades necesitan el permiso de Accesibilidad, las miniaturas de las ventanas, el de Grabación de pantalla, sincronizar las notas, permiso para usar la app Notas, y esconder iconos de la barra te pide elegir una carpeta de ajustes de macOS.
+**Conviene saber:** es gratis para uso personal y de código disponible: se puede leer y modificar, pero [no para uso comercial](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). La versión para descargar no está notarizada por Apple, así que macOS puede bloquearla en otras Mac. Algunas utilidades necesitan el permiso de Accesibilidad, las miniaturas de las ventanas, el de Grabación de pantalla, sincronizar las notas, permiso para usar la app Notas, y esconder íconos de la barra te pide elegir una carpeta de ajustes de macOS.
 
 [Página web](https://sergionvte.github.io/Brisa/es/) · [Repositorio](https://github.com/sergionvte/Brisa/blob/main/README.es.md) · [Instalación](https://github.com/sergionvte/Brisa/blob/main/README.es.md#instalación) · [Cambios](https://github.com/sergionvte/Brisa/blob/main/CHANGELOG.md)
 
 ## En el navegador
 
-No hay que instalar nada. Funcionan en el ordenador y en el teléfono, y lo que haces se queda en tu navegador.
+No tienes que instalar nada. Funcionan en la computadora y en el teléfono, y lo que haces se queda en tu navegador.
 
 ### Tapiz
 
@@ -68,7 +68,7 @@ Dibuja fondos de pantalla a la resolución exacta de tu teléfono, tableta, Mac 
 
 - Cinco estilos: patrones, formas por capas, abstractos, degradados y tipografía.
 - 35 paletas con versión oscura y clara, o tus propios colores, y texto con 20 tipografías.
-- Guarda en PNG o WebP, o como fondo dinámico que cambia con el modo claro y oscuro del Mac.
+- Guarda en PNG o WebP, o como fondo dinámico que cambia con el modo claro y oscuro de la Mac.
 
 **Conviene saber:** Safari no puede guardar en WebP. Los favoritos no se sincronizan entre dispositivos.
 
@@ -110,9 +110,9 @@ Dibuja avatares con líneas gruesas de tinta, pieza a pieza o al azar.
 
 Crea carruseles de Instagram y TikTok para recomendar apps de iPhone, con tus capturas en un iPhone 16 dibujado a escala.
 
-- Rellena los datos de la app desde la App Store.
+- Llena los datos de la app desde la App Store.
 - Dos plantillas y cuatro formatos, con flechas, círculos y anotaciones.
-- Exporta imágenes de 1080 px: a Fotos en el iPhone, o en un .zip en el ordenador.
+- Exporta imágenes de 1080 px: a Fotos en el iPhone, o en un .zip en la computadora.
 
 **Conviene saber:** solo está en español.
 
@@ -124,7 +124,7 @@ Crea carruseles de Instagram y TikTok para recomendar apps de iPhone, con tus ca
 
 Convierte un archivo YAML en una API completa con FastAPI: modelos, rutas, migración de la base de datos, permisos, pruebas y documentación.
 
-- Protegida desde el principio frente al OWASP API Top 10, con controles para SOC 2 e ISO 27701.
+- Protegida desde el principio contra el OWASP API Top 10, con controles para SOC 2 e ISO 27701.
 - Incluye inicio de sesión, cuentas, correo, tareas en segundo plano y límite de peticiones.
 - Exportación y borrado de datos personales, y cifrado de los campos sensibles.
 
