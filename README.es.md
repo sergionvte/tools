@@ -48,7 +48,7 @@ Siempre muestra lo que va a pasar antes de hacerlo, solo se conecta a internet c
 - **Mouse y ventanas:** cambio de ventana con miniaturas, como Alt + Tab, gestos del trackpad con el mouse, clic central y desplazamiento invertido.
 - **En el borde de la pantalla:** notas con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella; un bolsillo para tener archivos a la mano mientras los mueves, y el historial del portapapeles, que pega lo que elijas y se borra al salir.
 - **Mac:** mantenerla despierta, esconder íconos de la barra de menús tras una flecha y bloquear el teclado para limpiarlo.
-- **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`. Lo que las apps vuelven a crear se borra al momento: el espacio queda libre en dos clics.
+- **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`. Lo que las apps vuelven a crear se borra al momento: el espacio queda libre en dos clics. Cada grupo dice si se puede recuperar antes de que lo marques.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
 

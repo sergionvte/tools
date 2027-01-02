@@ -48,7 +48,7 @@ It always shows you what’s going to happen before doing it, only connects to t
 - **Mouse and windows:** window switching with previews, like Alt + Tab, trackpad gestures with a mouse, middle click and reverse scrolling.
 - **At the edge of the screen:** notes with the formatting of the Notes app, which can sync with your iPhone through it; a pocket to keep files at hand while you move them around, and a clipboard history that pastes what you choose and is deleted when you quit.
 - **Mac:** keep it awake, hide menu bar icons behind an arrow and lock the keyboard so you can clean it.
-- **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`. What apps create again is deleted right away, so the space is free in two clicks.
+- **Clean:** caches, temporary files, logs, Xcode leftovers and development folders such as `node_modules`. What apps create again is deleted right away, so the space is free in two clicks. Each group says whether it can be recovered before you select it.
 - **Organize:** sorts files by type or projects by technology, and can be undone. Downloads, Desktop and Documents can also be organized from the menu bar.
 - **Apps:** shows which ones use the most memory and uninstalls them along with their leftovers.
 
