@@ -7,7 +7,7 @@ Las herramientas que hice y para qué sirve cada una. Cada herramienta vive en s
 | Herramienta | Para qué sirve | Funciona en | Idiomas | Obtener |
 |---|---|---|---|---|
 | [**Meri**](#meri) | YouTube, X e Instagram sin distracciones | Safari para Mac | Español, inglés | [Descargar](https://github.com/sergionvte/Mediafari/releases/latest) |
-| [**Brisa**](#brisa) | Una Mac más limpia, ordenada y ligera | macOS 26 o posterior | Español, inglés | [Descargar](https://github.com/sergionvte/Brisa/releases/latest/download/Brisa.dmg) |
+| [**Brisa**](#brisa) | Lo que le faltaba a tu Mac, en un solo lugar | macOS 26 o posterior | Español, inglés | [Descargar](https://github.com/sergionvte/Brisa/releases/latest/download/Brisa.dmg) |
 | [**Tapiz**](#tapiz) | Fondos de pantalla a la medida exacta | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/tapiz/) |
 | [**Silueta**](#silueta) | Fotos de perfil con otro fondo | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/silueta/) |
 | [**Avatar-pic**](#avatar-pic) | Avatares a tinta en blanco y negro | Cualquier navegador | Español, inglés | [Abrir](https://sergionvte.github.io/avatar-pic/) |
@@ -40,17 +40,17 @@ Una extensión de Safari que quita lo que estorba en YouTube, X e Instagram y ag
 
 <img src="https://raw.githubusercontent.com/sergionvte/Brisa/main/docs/imagenes/inicio.png" width="640" alt="Pantalla de inicio de Brisa con el espacio que se puede liberar y lo que va a pasar">
 
-Una sola app para tener la Mac ligera y a la mano lo que más usas. Empezó para poner a punto una sola Mac y fue sumando las utilidades que iban haciendo falta, sin instalar una app para cada una. Casi no gasta: con la ventana cerrada usa alrededor del 0.03 % de un núcleo del procesador y entre 45 y 66 MB de memoria.
+El scroll como te gusta, atajos en los bordes del trackpad y tus notas siempre a la mano, sin instalar una app para cada cosa. Cada utilidad se enciende y se ajusta por su cuenta. Y cuando haga falta, también limpia y ordena. Casi no gasta: con la ventana cerrada usa alrededor del 0.03 % de un núcleo del procesador y entre 45 y 66 MB de memoria.
 
 Siempre muestra lo que va a pasar antes de hacerlo, solo se conecta a internet cuando le pides que busque actualizaciones o instale una, y no pide la contraseña de administrador.
 
+- **Bordes del trackpad:** desliza un dedo por un borde, toca dos veces una esquina o entra desde un borde, y pasa lo que elijas: volumen, brillo, música, pestañas, ventanas, pegar algo copiado, un temporizador y más. Puede ser distinto en cada app.
+- **Mouse y ventanas:** cambio de ventana con miniaturas, como Alt + Tab, gestos del trackpad con el mouse, clic central y desplazamiento invertido.
+- **En el borde de la pantalla:** notas con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella; un bolsillo para tener archivos a la mano mientras los mueves, y el historial del portapapeles, que pega lo que elijas y se borra al salir.
+- **Mac:** mantenerla despierta, esconder íconos de la barra de menús tras una flecha y bloquear el teclado para limpiarlo.
 - **Limpiar:** cachés, archivos temporales, registros, restos de Xcode y carpetas de desarrollo como `node_modules`. Lo que las apps vuelven a crear se borra al momento: el espacio queda libre en dos clics.
 - **Organizar:** ordena archivos por tipo o proyectos por tecnología, y se puede deshacer. Descargas, Escritorio y Documentos también se ordenan desde la barra de menús.
 - **Apps:** muestra cuáles gastan más memoria y las desinstala junto con sus restos.
-- **Bordes del trackpad:** desliza un dedo por un borde, toca dos veces una esquina o entra desde un borde, y pasa lo que elijas: volumen, brillo, música, pestañas, ventanas, pegar algo copiado, un temporizador y más. Puede ser distinto en cada app.
-- **En el borde de la pantalla:** notas con el formato de la app Notas, que se pueden sincronizar con el iPhone a través de ella; un bolsillo para tener archivos a la mano mientras los mueves, y el historial del portapapeles, que se borra al salir.
-- **Mouse y ventanas:** cambio de ventana con miniaturas, como Alt + Tab, gestos del trackpad con el mouse, clic central y desplazamiento invertido.
-- **Mac:** mantenerla despierta, esconder íconos de la barra de menús tras una flecha y bloquear el teclado para limpiarlo.
 
 **Conviene saber:** es gratis para uso personal y de código disponible: se puede leer y modificar, pero [no para uso comercial](https://github.com/sergionvte/Brisa/blob/main/LICENSE.md). La versión para descargar no está notarizada por Apple, así que macOS puede bloquearla en otras Mac. Algunas utilidades necesitan el permiso de Accesibilidad, las miniaturas de las ventanas, el de Grabación de pantalla, sincronizar las notas, permiso para usar la app Notas, y esconder íconos de la barra te pide elegir una carpeta de ajustes de macOS.
 
